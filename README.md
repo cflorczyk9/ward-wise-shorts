@@ -4,6 +4,27 @@ A short video series for Instagram Reels and TikTok. Each video ranks Chicago's 
 
 To make a new episode, open `PROMPT.md` and paste it into Claude Code.
 
+## Get started with Claude Code (easiest)
+
+1. Open Claude Code.
+2. Paste: *Download https://github.com/cflorczyk9/ward-wise-shorts, run its setup, and make the sample video.*
+3. Approve the commands Claude asks to run. The first setup takes about 10 minutes.
+4. After that, ask for any episode, for example: *Make an episode on the cheapest wards to rent.*
+
+Claude shows you the numbers and the voice script to approve before it makes the video.
+
+## Get started on a new Mac without Claude
+
+1. Open the Terminal app.
+2. Paste this line and press Enter:
+   ```
+   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/cflorczyk9/ward-wise-shorts/main/setup.sh)"
+   ```
+3. Type your Mac password if it asks. Wait about 10 minutes the first time.
+4. When it says "Ready", it shows the one line to make the sample video.
+
+It installs every tool the project needs, puts the project in a folder called `ward-wise-shorts` in your home folder, and downloads the song and the AI voice. Running it again is safe.
+
 ## What's in the folder
 
 ```
